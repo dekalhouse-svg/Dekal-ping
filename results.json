@@ -1,24 +1,24 @@
 {
-  "checked_at": "2026-12-15T15:40:45+00:00",
+  "checked_at": "2026-12-16T07:29:24+00:00",
   "results": [
     {
       "id": "web-store-api",
       "name": "WEB STORE API",
       "url": "https://web-store-back.onrender.com/api/",
-      "checked_at": "2026-12-15T15:39:45+00:00",
-      "status": "down",
-      "http_status": null,
-      "response_ms": 60103.6,
-      "error": "TimeoutError: The read operation timed out"
+      "checked_at": "2026-12-16T07:28:52+00:00",
+      "status": "up",
+      "http_status": 200,
+      "response_ms": 31582.9,
+      "error": null
     },
     {
       "id": "web-store-site",
       "name": "WEB STORE",
       "url": "https://web-store-74me.onrender.com",
-      "checked_at": "2026-12-15T15:40:45+00:00",
+      "checked_at": "2026-12-16T07:29:24+00:00",
       "status": "up",
       "http_status": 200,
-      "response_ms": 234.1,
+      "response_ms": 306.2,
       "error": null
     }
   ]
