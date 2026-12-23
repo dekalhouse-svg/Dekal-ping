@@ -1,24 +1,24 @@
 {
-  "checked_at": "2026-12-22T22:28:30+00:00",
+  "checked_at": "2026-12-23T02:47:22+00:00",
   "results": [
     {
       "id": "web-store-api",
       "name": "WEB STORE API",
       "url": "https://web-store-back.onrender.com/api/",
-      "checked_at": "2026-12-22T22:28:05+00:00",
+      "checked_at": "2026-12-23T02:47:01+00:00",
       "status": "up",
       "http_status": 200,
-      "response_ms": 24459.2,
+      "response_ms": 21361.6,
       "error": null
     },
     {
       "id": "web-store-site",
       "name": "WEB STORE",
       "url": "https://web-store-74me.onrender.com",
-      "checked_at": "2026-12-22T22:28:30+00:00",
+      "checked_at": "2026-12-23T02:47:22+00:00",
       "status": "up",
       "http_status": 200,
-      "response_ms": 213.4,
+      "response_ms": 180.6,
       "error": null
     }
   ]
